@@ -1,0 +1,613 @@
+
+          <div class="container">
+  <div class="container1">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+           <div class="sidebar1">
+               <div class="sidebar2"><i class="fa-solid fa-house"></i></div>
+               <div class="sidebar3">Home</div>
+           </div>
+           <div class="sidebar1">
+               <div class="sidebar2"><i class="fa-regular fa-building"></i></div>
+               <div class="sidebar3">About MC</div>
+           </div>
+            <div class="sidebar1">
+               <div class="sidebar2"><i class="fa-solid fa-ticket"></i></div>
+               <div class="sidebar3">Ticketing</div>
+           </div>
+           <div class="sidebar1">
+               <div class="sidebar2"><i class="fa-solid fa-house"></i></div>
+               <div class="sidebar3">MOM</div>
+           </div>
+          <div class="sidebar1">
+               <div class="sidebar2"><i class="fa-regular fa-circle-question"></i></div>
+               <div class="sidebar3">FAQ's</div>
+           </div>
+            <div class="sidebar1">
+               <div class="sidebar2"><i class="fa-solid fa-square-poll-vertical"></i></div>
+               <div class="sidebar3">Survay</div>
+           </div>
+  </aside>
+  </div>
+
+  <!-- /baby img -->
+  <div class="container2">
+  <div class="bgcf1">
+  <div class="bg-overlay"></div>
+  <h2 class="container21">Hi, Karthikeyan! Welcome to Our Intranet Portal</h2>
+</div>
+
+
+     <div class="container3">
+            <div class="container31">
+                 
+<div class="feature-grid">
+
+  <div class="feature-card yellow">
+    <img src="/Img/Img/callogo1.png" alt="">
+    <p class="container31a">Application</p>
+  </div>
+
+  <div class="feature-card green">
+    <img src="/Img/Img/callogo1.png" alt="">
+    <p class="container31a">Employee<br>Directory</p>
+  </div>
+
+  <div class="feature-card pink">
+    <img src="/Img/Img/callogo1.png" alt="">
+    <p class="container31a">Tweet<br>Corner</p>
+  </div>
+
+  <div class="feature-card green">
+    <img src="/Img/Img/callogo1.png" alt="">
+    <p class="container31a">Dashboard</p>
+  </div>
+
+  <div class="feature-card pink">
+    <img src="/Img/Img/callogo1.png" alt="">
+    <p class="container31a">Holiday<br>Calendar</p>
+  </div>
+
+  <div class="feature-card blue">
+    <img src="/Img/Img/callogo1.png" alt="">
+    <p class="container31a">MC Events<br>Calendar</p>
+  </div>
+
+  <div class="feature-card blue">
+    <img src="/Img/Img/callogo1.png" alt="">
+    <p class="container31a">Ideas</p>
+  </div>
+
+  <div class="feature-card green">
+    <img src="/Img/Img/callogo1.png" alt="">
+    <p class="container31a">Survey</p>
+  </div>
+
+  <div class="feature-card blue">
+    <img src="/Img/Img/callogo1.png" alt="">
+    <p class="container31a">Birthdays</p>
+  </div>
+
+</div>
+            </div>
+            <div class="container32">
+                <div class="tasks-card">
+
+  <!-- Header -->
+  <div class="tasks-header">
+    <h3>My Tasks</h3>
+    <button class="export-btn">Export</button>
+  </div>
+
+  <!-- Task 1 -->
+  <div class="task">
+    <h4>Update ECD training content for workers and partners</h4>
+    <p>Revise ECD training modules and schedules.</p>
+    <div class="task-meta">
+      <span class="tag">MOM</span>
+      <span class="date">📅 DUE DATE: JANUARY 10 2026</span>
+      <span class="status">Pending</span>
+    </div>
+  </div>
+
+  <hr />
+
+  <!-- Task 2 -->
+  <div class="task">
+    <h4>Consolidate latest annual reports, publications</h4>
+    <p>Vivamus tincidunt id turpis at dictum. Vivamus orci risus,</p>
+    <div class="task-meta">
+      <span class="tag">MOM</span>
+      <span class="date">📅 DUE DATE: JANUARY 10 2026</span>
+      <span class="status">Pending</span>
+    </div>
+  </div>
+
+  <hr />
+
+  <!-- Task 3 -->
+  <div class="task">
+    <h4>Conduct accessibility audit for WCAG compliance</h4>
+    <p>Suspendisse rhoncus orci vel odio ornare, non viverra</p>
+    <div class="task-meta">
+      <span class="tag">MOM</span>
+      <span class="date">📅 DUE DATE: JANUARY 10 2026</span>
+      <span class="status">Pending</span>
+    </div>
+  </div>
+
+</div>
+            </div>
+            <div class="container33">
+                <div class="calendar-card">
+
+  <!-- Header -->
+  <div class="calendar-header">
+    <h3>My Calendar</h3>
+    <button class="btn">Add Event</button>
+  </div>
+
+  <!-- Month Navigation -->
+  <div class="month-nav">
+    <span class="arrow">←</span>
+    <span class="month">January 2026</span>
+    <span class="arrow">→</span>
+  </div>
+
+  <!-- Weekdays -->
+  <div class="weekdays">
+    <span>Mon</span><span>Tue</span><span>Wed</span>
+    <span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+  </div>
+
+  <!-- Event -->
+  <div class="event">
+    <strong>Agile & Scrum Fundamentals...</strong>
+    <p>January 15 2026 - 10:00 - 12:00 PM</p>
+  </div>
+
+  <!-- Dates -->
+  <div class="dates">
+    <span class="muted">31</span>
+    <span class="muted">01</span>
+    <span class="muted">02</span>
+    <span>12</span><span>13</span><span>14</span>
+    <span class="active">15</span>
+    <span>16</span><span>17</span><span>18</span>
+    <span>19</span><span>20</span><span>21</span>
+    <span>22</span><span>23</span><span>24</span>
+    <span>25</span><span>26</span><span>27</span>
+    <span>28</span><span>29</span><span>30</span>
+    <span>31</span><span class="muted">01</span>
+  </div>
+
+</div>
+            </div>
+     </div>
+     
+
+<!-- /second container -->
+    <div class="container4">
+        <div  class="container41">
+               
+<div class="news-card">
+
+  <!-- Header -->
+  <div class="news-header">
+    <h3>News Feed</h3>
+    <a href="#" class="all-news">ALL NEWS</a>
+  </div>
+
+  <!-- Tabs -->
+  <div class="news-tabs">
+    <button class="tab active">Latest News</button>
+    <button class="tab">Latest Events</button>
+    <button class="tab">Updates & Announcements</button>
+  </div>
+
+  <!-- News Item -->
+  <div class="news-item">
+    <div class="date-box">
+      <span class="month">JAN</span>
+      <span class="day">25</span>
+      <span class="year">2026</span>
+    </div>
+
+    <div class="news-content">
+      <h4>Mobile Creches Strengthens Access to Quality Early Childhood Care for Children of Migrant ...</h4>
+      <p>
+        Mobile Creches continues its efforts to ensure that children of migrant and informal sector workers
+        have access to safe, nurturing, and development-focused childcare services....
+      </p>
+    </div>
+  </div>
+
+  <hr />
+
+  <!-- News Item -->
+  <div class="news-item">
+    <div class="date-box">
+      <span class="month">JAN</span>
+      <span class="day">14</span>
+      <span class="year">2026</span>
+    </div>
+
+    <div class="news-content">
+      <h4>Empowering Marginalised Women Through Structured Training and Skill Development in Childcare...</h4>
+      <p>
+        Through structured training programmes, Mobile Creches equips women from marginalised backgrounds
+        with essential childcare and early learning skills.
+      </p>
+    </div>
+  </div>
+
+  <hr />
+
+  <!-- News Item -->
+  <div class="news-item">
+    <div class="date-box">
+      <span class="month">JAN</span>
+      <span class="day">02</span>
+      <span class="year">2026</span>
+    </div>
+
+    <div class="news-content">
+      <h4>Promoting Holistic Early Childhood Development Through Integrated Health, Nutrition...</h4>
+      <p>
+        Mobile Creches adopts a holistic approach to early childhood development by integrating nutrition,
+        healthcare, early stimulation, and play-based learning. Regular health check-ups, nutritious meals,...
+      </p>
+    </div>
+  </div>
+
+</div>
+        </div>
+        <div  class="container42">
+              <div class="km-card">
+
+  <!-- Header -->
+  <div class="km-header">
+    <h3>Knowledge Management</h3>
+    <a href="#">VIEW ALL</a>
+  </div>
+
+  <!-- Item -->
+  <div class="km-item">
+    <div class="file-info">
+      <div class="file-icon pdf">PDF</div>
+      <div>
+        <h4>Early Learning Activity Toolkit Released for Field Teams</h4>
+        <p>📅 JANUARY 10 2026</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button>👁</button>
+      <button>⬇</button>
+    </div>
+  </div>
+
+  <hr>
+
+  <div class="km-item">
+    <div class="file-info">
+      <div class="file-icon doc">DOC</div>
+      <div>
+        <h4>Program Quality Checklist Updated With Safety Enhancements.docx</h4>
+        <p>📅 JANUARY 10 2026</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button>👁</button>
+      <button>⬇</button>
+    </div>
+  </div>
+
+  <hr>
+
+  <div class="km-item">
+    <div class="file-info">
+      <div class="file-icon xls">XLS</div>
+      <div>
+        <h4>Resource Pack Added: Nutrition & Health Monitoring Guidelines</h4>
+        <p>📅 JANUARY 10 2026</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button>👁</button>
+      <button>⬇</button>
+    </div>
+  </div>
+
+  <hr>
+
+  <div class="km-item">
+    <div class="file-info">
+      <div class="file-icon pdf">PDF</div>
+      <div>
+        <h4>Early Learning Activity Toolkit Released for Field Teams</h4>
+        <p>📅 JANUARY 10 2026</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button>👁</button>
+      <button>⬇</button>
+    </div>
+  </div>
+
+
+</div>
+        </div>
+    </div>
+          
+
+    <!-- containder 3 -->
+   <div class="container5">
+            <div class="container51">
+              <div class="resource-hub">
+
+  <!-- Header -->
+  <div class="hub-header">
+    <h2>Department Resource Hub</h2>
+
+    <div class="search-area">
+       
+       <div class="search-box">
+              <input type="text" placeholder=" Search by Document">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+ 
+            </div>
+      
+       <div class="search-box">
+ <input type="text" placeholder=" Search by tags">  
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </div>
+    </div>
+  </div>
+
+  <div class="hub-body">
+
+    <!-- Sidebar -->
+    <aside class="hub-sidebar">
+      <button class="active">Human Resources</button>
+      <button>Program Operations</button>
+      <button>Health & Safety</button>
+      <button>Finance & Accounts</button>
+      <button>CSR & Community</button>
+    </aside>
+
+    <!-- Content -->
+    <section class="hub-content">
+
+      <div class="doc-grid">
+
+        <!-- Card -->
+        <div class="doc-card">
+          <span class="file pdf">PDF</span>
+          <p>HR Leave & Attendance Policy</p>
+        </div>
+
+        <div class="doc-card">
+          <span class="file doc">DOC</span>
+          <p>Child Enrollment & Exit SOP</p>
+        </div>
+
+        <div class="doc-card">
+          <span class="file xls">EXCEL</span>
+          <p>Field Visit & Reporting SOP</p>
+        </div>
+
+        <div class="doc-card">
+          <span class="file doc">DOC</span>
+          <p>Emergency Response & Safety</p>
+        </div>
+
+        <div class="doc-card">
+          <span class="file pdf">PDF</span>
+          <p>Nutrition & Meal Distribution SOP</p>
+        </div>
+
+        <div class="doc-card">
+          <span class="file doc">DOC</span>
+          <p>Emergency Response & Safety</p>
+        </div>
+
+        <div class="doc-card">
+          <span class="file pdf">PDF</span>
+          <p>Classroom Activity Planning SOP</p>
+        </div>
+
+        <div class="doc-card">
+          <span class="file doc">DOC</span>
+          <p>Incident Reporting & Escalation SOP</p>
+        </div>
+
+        <div class="doc-card">
+          <span class="file xls">EXCEL</span>
+          <p>Monthly Data Collection SOP</p>
+        </div>
+
+        <div class="doc-card">
+          <span class="file doc">DOC</span>
+          <p>Emergency Response & Safety</p>
+        </div>
+
+        <div class="doc-card">
+          <span class="file pdf">PDF</span>
+          <p>Meal Preparation & Storage SOP</p>
+        </div>
+
+        <div class="doc-card">
+          <span class="file doc">DOC</span>
+          <p>Emergency Response & Safety</p>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+</div>
+
+   </div>
+   </div>
+
+
+  <!-- container6 -->
+
+
+   <div class="container6">
+     <div class="container61">
+                <div class="container61a">
+<div class="gallery-card">
+
+  <!-- Header -->
+  <div class="gallery-header">
+    <h3>Photo and Video Gallery</h3>
+
+    <div class="gallery-actions">
+      <div class="search-box">
+       <input type="text" placeholder="Search by tags">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+      </div>
+      <a href="#" class="view-all">VIEW ALL</a>
+      <div class="dots">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Grid -->
+  <div class="gallery-grid">
+
+    <div class="gallery-item">
+      <img src="https://picsum.photos/300/200?1" alt="">
+      <div class="overlay">
+        <h4>Work Anniversaries</h4>
+        <span>125 PHOTOS</span>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://picsum.photos/300/200?2" alt="">
+      <div class="overlay">
+        <h4>Events & Celebrations</h4>
+        <span>221 PHOTOS</span>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://picsum.photos/300/200?3" alt="">
+      <div class="overlay">
+        <h4>People & Milestones</h4>
+        <span>98 PHOTOS</span>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://picsum.photos/300/200?4" alt="">
+      <div class="overlay">
+        <h4>Achievements & Recognition</h4>
+        <span>12 PHOTOS</span>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://picsum.photos/300/200?5" alt="">
+      <div class="overlay">
+        <h4>Life at Workplace</h4>
+        <span>89 PHOTOS</span>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+                </div>
+                <div class="container61b">
+ <div class="social-card">
+  <h3>Social Links</h3>
+  <p>Stay connected with us across our social platforms.</p>
+
+  <div class="social-icons">
+    <a href="#" class="icon fb" aria-label="Facebook">f</a>
+    <a href="#" class="icon x" aria-label="X">X</a>
+    <a href="#" class="icon in" aria-label="LinkedIn">in</a>
+    <a href="#" class="icon ig" aria-label="Instagram">◎</a>
+    <a href="#" class="icon wa" aria-label="WhatsApp">🟢</a>
+    <a href="#" class="icon yt" aria-label="YouTube">▶</a>
+  </div>
+</div>
+                </div>
+
+     </div>
+   </div>
+       <!-- container7 -->
+
+
+</div>
+
+
+    
+    
+
+    </div>
+
+     <div class="container7">
+         <footer class="footer">
+
+  <div class="footer-top">
+
+    <!-- About -->
+    <div class="footer-col">
+      <h3>About Us</h3>
+      <p>
+        Mobile Creches was conceptualized during the planning of the
+        Gandhi Centenary celebrations on March 14, 1969. Initially
+        known as Kasturba Shishu Vihar, it started as a small project
+        at Rajghat amidst the chaos of the worksite. Meera
+        Mahadevan led the initiative, and Devika Singh joined a few
+        months later.
+      </p>
+      <a href="#" class="read-more">READ MORE</a>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul class="links">
+        <li>▶ Application</li>
+        <li>▶ Employee Directory</li>
+        <li>▶ Tweet Corner</li>
+        <li>▶ Dashboard</li>
+        <li>▶ Holiday Calendar</li>
+        <li>▶ Ideas</li>
+        <li>▶ Survey</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-col">
+      <h3>Contact Info</h3>
+      <ul class="contact">
+        <li>📍 DIZ Area, Raja Bazaar, Sector IV, New Delhi 110001, India</li>
+        <li>📞 +91 11 23347635, 23347281</li>
+        <li>✉️ Google Map Link for National Office</li>
+        <li>🌐 https://www.mobilecreches.org/</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    © 2026 Mobile Creches. All Rights Reserved
+  </div>
+
+  <!-- Scroll Top -->
+  <button class="scroll-top">↑</button>
+
+</footer>
+ 
+   
+      </div>
